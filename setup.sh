@@ -339,8 +339,7 @@ Service URLs:
       ${YELLOW}!! When connecting to Mongodb use 'mongodb' (the container name) NOT localhost!!
 
   ${BRIGHT_GREEN}Access MongoDB with:${NC}
-    1. ${YELLOW}CLI${CLI_CONTEXT}:${NC}  docker exec -it mongodb mongosh -u ${MONGO_INITDB_ROOT_USERNAME} -p ${MONGO_INITDB_ROOT_PASSWORD}
-    2. ${YELLOW}GUI (Compass, connect from your host):${NC}  mongodb://${MONGO_INITDB_ROOT_USERNAME}:${MONGO_INITDB_ROOT_PASSWORD}@${SERVER_IP}:27017
+      ${YELLOW}CLI${CLI_CONTEXT}:${WHITE}  docker exec -it mongodb mongosh -u ${MONGO_INITDB_ROOT_USERNAME} -p ${MONGO_INITDB_ROOT_PASSWORD}
 
 ${NC}
 EOF
