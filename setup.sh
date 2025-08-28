@@ -216,7 +216,7 @@ check_gce_firewall() {
         PROJECT_ID=$(curl -s --connect-timeout 2 -H "Metadata-Flavor: Google" http://metadata.google.internal/computeMetadata/v1/project/project-id || echo "")
 
         if [ -n "$PROJECT_ID" ]; then
-            local FIREWALL_URL="https://console.cloud.google.com/vpc/firewall?project=$PROJECT_ID"
+            local FIREWALL_URL="https://console.cloud.google.com/net-security/firewall-manager/firewall-policies/list?referrer=search&project=$PROJECT_ID"
             echo "An equivalent rule might already exist. You can verify your configuration at the following URL:"
             echo -e "${YELLOW}$FIREWALL_URL${NC}"
         fi
