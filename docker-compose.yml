@@ -9,9 +9,9 @@ services:
       # Credentials are sourced from the .env file.
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
       MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
-    ports:
+    #ports:
       # PRODUCTION WARNING: In production, database ports should generally not be exposed to the public internet.
-      - "27017:27017"
+      #- "27018:27017"
     volumes:
       # Persists MongoDB data on the host machine.
       - mongodb_data:/data/db
